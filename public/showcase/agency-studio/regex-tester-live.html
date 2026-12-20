@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agency Studio — Live Regex Tester</title>
+  <link rel="stylesheet" href="regex-tester-live.css" />
+</head>
+<body>
+  <main class="rx-app">
+    <header class="rx-header">
+      <h1>Live Regular Expression Tester</h1>
+      <p>Agency Studio — flag tester, match highlighter &amp; capture-group table</p>
+    </header>
+    <section class="rx-controls">
+      <input id="rx-pattern" type="text" value="(\w+)@(\w+\.\w+)" placeholder="Regex pattern..." aria-label="Regex pattern" />
+      <div class="rx-flags">
+        <label><input type="checkbox" value="g" checked />g</label>
+        <label><input type="checkbox" value="i" checked />i</label>
+        <label><input type="checkbox" value="m" />m</label>
+      </div>
+    </section>
+    <p id="rx-error" class="rx-error" hidden></p>
+    <textarea id="rx-text" spellcheck="false">Contact support@example.com or sales@demo.org for help.</textarea>
+    <section class="rx-panel">
+      <h2>Highlighted Matches</h2>
+      <div id="rx-highlight" class="rx-highlight"></div>
+    </section>
+    <section class="rx-panel">
+      <h2>Capture Groups</h2>
+      <table>
+        <thead><tr><th>#</th><th>Match</th><th>Index</th><th>Groups</th></tr></thead>
+        <tbody id="rx-groups"></tbody>
+      </table>
+    </section>
+  </main>
+  <script type="module" src="regex-tester-live.js"></script>
+</body>
+</html>
