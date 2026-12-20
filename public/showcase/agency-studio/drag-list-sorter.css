@@ -1,0 +1,23 @@
+:root {
+  --bg: #0b1120;
+  --panel: #111a2e;
+  --border: #24324f;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); padding: 24px; }
+.dl-app { max-width: 680px; margin: 0 auto; display: grid; gap: 16px; }
+.dl-header h1 { margin: 0 0 4px; font-size: 1.5rem; }
+.dl-header p { margin: 0; color: var(--muted); }
+.dl-card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 16px; display: grid; gap: 12px; }
+.dl-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.dl-item { display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; cursor: grab; }
+.dl-item.dragging { opacity: 0.45; }
+.dl-item.drop-target { border-top: 3px solid var(--accent); }
+.dl-grip { color: var(--muted); font-family: ui-monospace, monospace; user-select: none; }
+.dl-title { flex: 1; }
+.dl-item button { background: #1e293b; color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 4px 8px; cursor: pointer; }
+.dl-item button:focus-visible, .dl-item:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.dl-readout { font-family: ui-monospace, monospace; font-size: 0.85rem; color: var(--muted); }
