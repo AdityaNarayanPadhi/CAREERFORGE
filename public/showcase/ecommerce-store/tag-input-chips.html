@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecommerce Store — Multi-Tag Autocomplete</title>
+  <link rel="stylesheet" href="tag-input-chips.css" />
+</head>
+<body>
+  <main class="tag-app">
+    <header class="tag-header">
+      <h1>Multi-Tag Autocomplete Chip Input</h1>
+      <p>Ecommerce Store — duplicate guard, keyboard navigation &amp; max-tag cap</p>
+    </header>
+    <section class="tag-card">
+      <div class="tag-meta">
+        <span>Selected Tags</span>
+        <span id="tag-counter" class="tag-counter">0 / 8</span>
+      </div>
+      <div id="tag-box" class="tag-box">
+        <div id="tag-chips" class="tag-chips"></div>
+        <input id="tag-input" type="text" placeholder="Type to add or filter..." autocomplete="off" />
+      </div>
+      <ul id="tag-suggestions" class="tag-suggestions" role="listbox"></ul>
+      <p id="tag-status" class="tag-status" aria-live="polite"></p>
+    </section>
+  </main>
+  <script type="module" src="tag-input-chips.js"></script>
+</body>
+</html>

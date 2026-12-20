@@ -1,0 +1,27 @@
+:root {
+  --bg: #0b1120;
+  --panel: #111a2e;
+  --border: #24324f;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #6366f1;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); padding: 24px; }
+.tag-app { max-width: 720px; margin: 0 auto; display: grid; gap: 16px; }
+.tag-header h1 { margin: 0 0 4px; font-size: 1.5rem; }
+.tag-header p { margin: 0; color: var(--muted); }
+.tag-card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 16px; display: grid; gap: 10px; }
+.tag-meta { display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--muted); }
+.tag-counter { background: rgba(99, 102, 241, 0.2); color: #a5b4fc; padding: 2px 8px; border-radius: 999px; font-weight: 600; }
+.tag-box { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; }
+.tag-box:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25); }
+.tag-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; background: rgba(99, 102, 241, 0.22); color: #e0e7ff; padding: 4px 10px; border-radius: 999px; font-size: 0.85rem; }
+.chip button { background: none; border: none; color: inherit; cursor: pointer; font-weight: 700; padding: 0; }
+#tag-input { flex: 1 1 140px; min-width: 120px; background: transparent; color: var(--text); border: none; outline: none; font-size: 0.95rem; padding: 4px; }
+.tag-suggestions { list-style: none; margin: 0; padding: 0; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.tag-suggestions:empty { display: none; }
+.tag-suggestions li { padding: 8px 12px; cursor: pointer; background: var(--bg); border-bottom: 1px solid var(--border); }
+.tag-suggestions li:hover, .tag-suggestions li.active { background: rgba(99, 102, 241, 0.25); }
+.tag-status { margin: 0; min-height: 1.2em; font-size: 0.85rem; color: #fca5a5; }
