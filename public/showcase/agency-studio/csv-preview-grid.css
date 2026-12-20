@@ -1,0 +1,26 @@
+:root {
+  --bg: #0b1120;
+  --panel: #111a2e;
+  --border: #24324f;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #10b981;
+  --warn: #f59e0b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); padding: 24px; }
+.csv-app { max-width: 1080px; margin: 0 auto; display: grid; gap: 16px; }
+.csv-header h1 { margin: 0 0 4px; font-size: 1.5rem; }
+.csv-header p { margin: 0; color: var(--muted); }
+.csv-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+select, button, textarea { background: var(--panel); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 8px 12px; }
+button { cursor: pointer; font-weight: 600; }
+button.accent { background: var(--accent); color: #052e16; border-color: var(--accent); }
+textarea { width: 100%; min-height: 120px; font-family: ui-monospace, monospace; font-size: 0.9rem; }
+.csv-badge { font-size: 0.85rem; color: var(--accent); font-family: ui-monospace, monospace; }
+.csv-table-wrap { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; overflow: auto; max-height: 360px; }
+table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+thead th { position: sticky; top: 0; background: #16223b; text-align: left; padding: 10px; border-bottom: 1px solid var(--border); }
+tbody td { padding: 8px 10px; border-bottom: 1px solid var(--border); }
+tr.malformed td { background: rgba(245, 158, 11, 0.14); }
+.type-badge { display: inline-block; margin-left: 6px; padding: 1px 6px; border-radius: 999px; font-size: 0.7rem; background: rgba(16, 185, 129, 0.18); color: #6ee7b7; }
