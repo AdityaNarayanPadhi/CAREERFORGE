@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agritech Precision Farming — HSL/HEX/RGB Color Picker</title>
+  <link rel="stylesheet" href="color-picker-wheel.css" />
+</head>
+<body>
+  <main class="cp-app">
+    <header class="cp-header">
+      <h1>Interactive HSL/HEX/RGB Color Picker</h1>
+      <p>Agritech Precision Farming — live color converter &amp; CSS variable swatch exporter</p>
+    </header>
+    <section class="cp-card">
+      <div class="cp-preview-row">
+        <div id="cp-swatch" class="cp-swatch"></div>
+        <div class="cp-sliders">
+          <label>Hue (<span id="h-val">142</span>°)<input id="cp-h" type="range" min="0" max="360" value="142" /></label>
+          <label>Saturation (<span id="s-val">71</span>%)<input id="cp-s" type="range" min="0" max="100" value="71" /></label>
+          <label>Lightness (<span id="l-val">45</span>%)<input id="cp-l" type="range" min="0" max="100" value="45" /></label>
+        </div>
+      </div>
+      <div class="cp-outputs">
+        <code id="cp-hex">#21c45d</code>
+        <code id="cp-rgb">rgb(33, 196, 93)</code>
+        <code id="cp-hsl">hsl(142, 71%, 45%)</code>
+        <button id="cp-save" type="button" class="accent">Save Swatch</button>
+      </div>
+      <div id="cp-strip" class="cp-strip"></div>
+      <pre id="cp-cssvars" class="cp-cssvars"></pre>
+    </section>
+  </main>
+  <script type="module" src="color-picker-wheel.js"></script>
+</body>
+</html>

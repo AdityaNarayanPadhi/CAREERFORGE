@@ -1,0 +1,23 @@
+:root {
+  --bg: #0b1120;
+  --panel: #111a2e;
+  --border: #24324f;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); padding: 24px; }
+.cp-app { max-width: 760px; margin: 0 auto; display: grid; gap: 16px; }
+.cp-header h1 { margin: 0 0 4px; font-size: 1.5rem; }
+.cp-header p { margin: 0; color: var(--muted); }
+.cp-card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 20px; display: grid; gap: 16px; }
+.cp-preview-row { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+.cp-swatch { width: 120px; height: 120px; border-radius: 12px; border: 1px solid var(--border); background: #21c45d; }
+.cp-sliders { flex: 1 1 220px; display: grid; gap: 10px; }
+.cp-sliders label { display: grid; gap: 4px; font-size: 0.85rem; color: var(--muted); }
+.cp-outputs { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.cp-outputs code { background: var(--bg); border: 1px solid var(--border); padding: 6px 10px; border-radius: 999px; font-family: ui-monospace, monospace; font-size: 0.85rem; }
+button.accent { background: #22c55e; color: #052e16; border: none; border-radius: 6px; padding: 8px 14px; font-weight: 700; cursor: pointer; }
+.cp-strip { display: flex; flex-wrap: wrap; gap: 8px; }
+.cp-mini { width: 32px; height: 32px; border-radius: 6px; border: 1px solid var(--border); }
+.cp-cssvars { margin: 0; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px; font-family: ui-monospace, monospace; font-size: 0.85rem; }
