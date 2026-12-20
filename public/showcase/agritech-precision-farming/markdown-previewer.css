@@ -1,0 +1,21 @@
+:root {
+  --bg: #0b1120;
+  --panel: #111a2e;
+  --border: #24324f;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #22c55e;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); padding: 24px; }
+.md-app { max-width: 1080px; margin: 0 auto; display: grid; gap: 14px; }
+.md-header h1 { margin: 0 0 4px; font-size: 1.5rem; }
+.md-header p { margin: 0; color: var(--muted); }
+.md-toolbar { display: flex; flex-wrap: wrap; gap: 8px; }
+.md-toolbar button { background: var(--panel); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 6px 12px; cursor: pointer; font-weight: 600; }
+.md-split { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+textarea, .md-preview { background: var(--panel); color: var(--text); border: 1px solid var(--border); border-radius: 10px; padding: 14px; min-height: 280px; }
+textarea { font-family: ui-monospace, monospace; font-size: 0.9rem; resize: vertical; }
+.md-preview h1, .md-preview h2, .md-preview h3 { margin-top: 0; color: var(--accent); }
+.md-preview code { background: var(--bg); padding: 2px 6px; border-radius: 4px; font-family: ui-monospace, monospace; }
+.md-preview ul { padding-left: 20px; }

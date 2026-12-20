@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agritech Precision Farming — Markdown Previewer</title>
+  <link rel="stylesheet" href="markdown-previewer.css" />
+</head>
+<body>
+  <main class="md-app">
+    <header class="md-header">
+      <h1>Live Split-Pane Markdown Parser</h1>
+      <p>Agritech Precision Farming — sanitized HTML previewer with formatting toolbar</p>
+    </header>
+    <section class="md-toolbar">
+      <button type="button" data-snippet="# Heading">H1</button>
+      <button type="button" data-snippet="**bold**">Bold</button>
+      <button type="button" data-snippet="*italic*">Italic</button>
+      <button type="button" data-snippet="\`code\`">Code</button>
+      <button type="button" data-snippet="- list item">List</button>
+    </section>
+    <section class="md-split">
+      <textarea id="md-input" spellcheck="false"># Field Report
+
+Soil moisture is **optimal** across *Sector B*.
+
+- Sensor #1: 42%
+- Sensor #2: 45%
+
+Status: `NORMAL`</textarea>
+      <article id="md-preview" class="md-preview"></article>
+    </section>
+  </main>
+  <script type="module" src="markdown-previewer.js"></script>
+</body>
+</html>
