@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecommerce Store — JSON Tree Explorer</title>
+  <link rel="stylesheet" href="json-tree-viewer.css" />
+</head>
+<body>
+  <main class="jt-app">
+    <header class="jt-header">
+      <h1>Collapsible JSON Tree Explorer</h1>
+      <p>Ecommerce Store — inspect nested JSON structures &amp; copy paths</p>
+    </header>
+    <section class="jt-toolbar">
+      <input id="jt-search" type="search" placeholder="Filter keys..." aria-label="Filter keys" />
+      <button id="jt-expand" type="button">Expand All</button>
+      <button id="jt-collapse" type="button" class="secondary">Collapse All</button>
+      <button id="jt-parse" type="button" class="accent">Parse JSON</button>
+    </section>
+    <section class="jt-layout">
+      <div class="jt-panel">
+        <label for="jt-input">JSON Input</label>
+        <textarea id="jt-input" spellcheck="false">{"hub":"Ecommerce Store","active":true,"version":2,"metrics":{"items":42,"latencyMs":18.5},"tags":["modular","fast"],"error":null}</textarea>
+        <p id="jt-error" class="jt-error" role="alert" hidden></p>
+      </div>
+      <div class="jt-panel">
+        <div class="jt-tree-head">
+          <span>Tree Output</span>
+          <span id="jt-copied" class="jt-copied" hidden>Path copied!</span>
+        </div>
+        <div id="jt-tree" class="jt-tree" role="tree"></div>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="json-tree-viewer.js"></script>
+</body>
+</html>
