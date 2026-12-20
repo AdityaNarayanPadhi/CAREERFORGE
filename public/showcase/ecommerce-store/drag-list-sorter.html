@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecommerce Store — Accessible Drag &amp; Drop List</title>
+  <link rel="stylesheet" href="drag-list-sorter.css" />
+</head>
+<body>
+  <main class="dl-app">
+    <header class="dl-header">
+      <h1>Accessible Drag-and-Drop Reorderable List</h1>
+      <p>Ecommerce Store — pointer drag plus keyboard up/down reordering</p>
+    </header>
+    <section class="dl-card">
+      <ul id="dl-list" class="dl-list"></ul>
+      <div class="dl-readout">
+        <span class="label">Serialized Order:</span>
+        <code id="dl-order"></code>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="drag-list-sorter.js"></script>
+</body>
+</html>
