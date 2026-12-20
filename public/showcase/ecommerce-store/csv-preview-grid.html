@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecommerce Store — CSV Delimiter Parser</title>
+  <link rel="stylesheet" href="csv-preview-grid.css" />
+</head>
+<body>
+  <main class="csv-app">
+    <header class="csv-header">
+      <h1>CSV Delimiter Parser &amp; Column Type Inspector</h1>
+      <p>Ecommerce Store — client-side CSV parsing with inferred column types</p>
+    </header>
+    <section class="csv-controls">
+      <label>Delimiter
+        <select id="csv-delim">
+          <option value="auto">Auto-detect</option>
+          <option value=",">Comma (,)</option>
+          <option value=";">Semicolon (;)</option>
+          <option value="	">Tab (\t)</option>
+          <option value="|">Pipe (|)</option>
+        </select>
+      </label>
+      <button id="csv-parse" type="button" class="accent">Parse CSV</button>
+      <button id="csv-sample" type="button">Load Sample</button>
+      <span id="csv-detected" class="csv-badge"></span>
+    </section>
+    <textarea id="csv-input" spellcheck="false">id,name,price,active,updated
+1,"Alpha Kit",29.99,true,2026-01-10
+2,"Beta Pack",49.50,false,2026-02-14
+3,"Gamma Node",19.00,true,2026-03-01</textarea>
+    <section class="csv-table-wrap">
+      <table id="csv-table"></table>
+    </section>
+  </main>
+  <script type="module" src="csv-preview-grid.js"></script>
+</body>
+</html>
